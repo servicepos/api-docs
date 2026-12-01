@@ -36,6 +36,5 @@ Some endpoints support both methods for backwards compatibility. On those endpoi
 ### Limits on `paginationStart`
 
 - **Endpoints that support cursor-based pagination:** `paginationStart` is limited to **24999**. Requests with a higher offset are rejected with `400 Bad Request`. To page beyond the first 25000 items, use cursor-based pagination.
-- **Endpoints without cursor-based pagination:** `paginationStart` is not limited.
 
-Check the documentation of each endpoint to see which of these applies.
+Check the documentation of each endpoint to see which of these applies. We currently working on supporting cursor pagination on all endpoints. 
