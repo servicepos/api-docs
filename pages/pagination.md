@@ -33,4 +33,8 @@ For example, if you want to access the third page of a pagination with 10 items 
 
 Some endpoints support both methods for backwards compatibility. On those endpoints we recommend switching to cursor-based pagination.
 
-`paginationStart` is limited to **2500**. To page beyond the first 2500 items, use cursor-based pagination.
+### Limits on `paginationStart`
+
+- **Endpoints that support cursor-based pagination:** `paginationStart` is limited to **24999**. Requests with a higher offset are rejected with `400 Bad Request`. To page beyond the first 25000 items, use cursor-based pagination.
+
+Check the documentation of each endpoint to see which of these applies. We currently working on supporting cursor pagination on all endpoints. 
